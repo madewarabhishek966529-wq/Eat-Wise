@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EatWise — Know what's on the plate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700;900&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav__brand"><span class="tick">/</span>EatWise</a>
+  <div class="nav__links">
+    <a href="#how">How it works</a>
+    <a href="#label">The label</a>
+    <a href="#chat">Ask it</a>
+  </div>
+  <div class="nav__cta">
+    <a href="auth.html" class="btn btn-ghost">Log in</a>
+    <a href="auth.html" class="btn btn-primary">Start free</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section style="padding: 72px 48px 96px; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 60px; align-items: center; max-width: 1280px; margin: 0 auto;">
+  <div>
+    <div class="eyebrow" style="margin-bottom: 18px;">Photo in, facts out</div>
+    <h1 style="font-size: 58px; line-height: 1.02; margin-bottom: 24px;">Every meal,<br>read like a label.</h1>
+    <p style="font-size: 18px; color: var(--ink-soft); max-width: 480px; margin-bottom: 34px;">
+      Snap a photo or describe what you ate. EatWise breaks it down the way the back of a
+      box would — calories, macros, and the ingredients doing the work — then remembers it for you.
+    </p>
+    <div style="display: flex; gap: 14px; margin-bottom: 44px;">
+      <a href="auth.html" class="btn btn-primary">Analyze your first meal</a>
+      <a href="#how" class="btn btn-ghost">See how it works</a>
+    </div>
+    <div style="display: flex; gap: 36px;">
+      <div class="stat"><span class="stat__value">2.4s</span><span class="stat__label">Avg. analysis time</span></div>
+      <div class="stat"><span class="stat__value">11k+</span><span class="stat__label">Meals logged</span></div>
+      <div class="stat"><span class="stat__value">100%</span><span class="stat__label">No mock data</span></div>
+    </div>
+  </div>
+
+  <!-- signature nutrition label -->
+  <div style="display: flex; justify-content: center;">
+    <div class="label-card">
+      <div class="eyebrow" style="margin-bottom: 4px;">Analysis Label</div>
+      <div class="label-card__title">Grilled Salmon Bowl</div>
+      <div class="label-card__serving">
+        <span>Serving size 1 bowl (412g)</span>
+        <span>Scanned 6:41 PM</span>
+      </div>
+      <div class="label-card__cal">
+        <span style="font-family: var(--mono); font-size: 13px;">Calories</span>
+        <span class="label-card__cal-value">560</span>
+      </div>
+      <div class="label-card__row"><b>Total Fat</b><span>24g</span></div>
+      <div class="label-card__row indent"><span>Saturated Fat</span><span>4g</span></div>
+      <div class="label-card__row"><b>Protein</b><span>42g</span></div>
+      <div class="label-card__row"><b>Carbohydrates</b><span>38g</span></div>
+      <div class="label-card__row indent"><span>Fiber</span><span>7g</span></div>
+      <div class="label-card__row"><b>Sodium</b><span>410mg</span></div>
+      <div class="label-card__foot">
+        Detected: salmon, brown rice, avocado, edamame, sesame dressing.
+        Confidence 94%.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" style="border-top: 1px solid var(--line); padding: 72px 48px; max-width: 1280px; margin: 0 auto;">
+  <h2 style="font-size: 32px; margin-bottom: 44px;">Three steps, no guesswork.</h2>
+  <div class="grid grid-3">
+    <div style="border-top: 4px solid var(--ink); padding-top: 16px;">
+      <div class="eyebrow" style="margin-bottom: 10px;">Capture</div>
+      <h3 style="font-size: 20px; margin-bottom: 10px;">Photo or a few words</h3>
+      <p style="color: var(--ink-soft); font-size: 15px;">Upload a picture of your plate, or just type what's on it. No barcode, no scale required.</p>
+    </div>
+    <div style="border-top: 4px solid var(--ink); padding-top: 16px;">
+      <div class="eyebrow" style="margin-bottom: 10px;">Analyze</div>
+      <h3 style="font-size: 20px; margin-bottom: 10px;">A label in seconds</h3>
+      <p style="color: var(--ink-soft); font-size: 15px;">EatWise identifies ingredients and portions, then builds a full nutrition breakdown.</p>
+    </div>
+    <div style="border-top: 4px solid var(--ink); padding-top: 16px;">
+      <div class="eyebrow" style="margin-bottom: 10px;">Save & ask</div>
+      <h3 style="font-size: 20px; margin-bottom: 10px;">It remembers, you ask</h3>
+      <p style="color: var(--ink-soft); font-size: 15px;">Every meal saves to your log. Ask EatWise anything about your week — it already knows.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CHAT TEASER -->
+<section id="chat" style="border-top: 1px solid var(--line); padding: 72px 48px; background: var(--forest-deep); color: var(--paper);">
+  <div style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
+    <div>
+      <div class="eyebrow" style="color: var(--yolk);">Ask your log</div>
+      <h2 style="color: var(--white); font-size: 32px; margin: 14px 0 16px;">"How much protein have I had today?"</h2>
+      <p style="color: rgba(234,230,218,0.75); font-size: 15px; max-width: 420px;">
+        Chat directly with your food history. EatWise answers from what you've actually
+        logged — not a generic database.
+      </p>
+    </div>
+    <div class="mono" style="background: rgba(234,230,218,0.06); border: 1px solid rgba(234,230,218,0.2); border-radius: var(--radius); padding: 20px; font-size: 13px; line-height: 1.8;">
+      <div style="color: var(--yolk);">&gt; how much protein today?</div>
+      <div style="color: rgba(234,230,218,0.85);">You've logged 96g so far across 2 meals —<br>salmon bowl (42g) and a Greek yogurt (54g).<br>About 24g short of your 120g target.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER CTA -->
+<section style="padding: 80px 48px; text-align: center;">
+  <h2 style="font-size: 34px; margin-bottom: 20px;">Start reading your plate.</h2>
+  <a href="auth.html" class="btn btn-primary">Create free account</a>
+</section>
+
+<footer style="border-top: 1px solid var(--line); padding: 28px 48px; display: flex; justify-content: space-between; font-family: var(--mono); font-size: 12px; color: var(--ink-soft);">
+  <span>EatWise — Built with Firebase & OpenCode.ai</span>
+  <span>&copy; 2026</span>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

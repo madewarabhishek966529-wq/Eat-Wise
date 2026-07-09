@@ -1,0 +1,32 @@
+rules_version = '2';
+
+// Deploy with: firebase deploy --only firestore:rules
+//
+// Data model (all per-user, under users/{userId}):
+//   users/{userId}/meals/{mealId}
+//   users/{userId}/waterLogs/{logId}
+//   users/{userId}/weightLogs/{logId}
+//
+// The backend itself uses the Firebase Admin SDK (see backend/config/
+// firebaseAdmin.js), which bypasses these rules entirely — that's why
+// requireAuth (middleware/auth.middleware.js) verifies the caller's ID
+// token before any read/write happens. These rules are what protect the
+// data if a client ever talks to Firestore directly instead of through
+// the backend.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+
+      match /meals/{mealId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+      match /waterLogs/{logId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+      match /weightLogs/{logId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+  }
+}

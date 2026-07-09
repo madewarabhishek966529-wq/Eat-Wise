@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in — EatWise</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700;900&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav__brand"><span class="tick">/</span>EatWise</a>
+  <div></div>
+  <div class="nav__cta"><a href="index.html" class="btn btn-ghost">Back home</a></div>
+</nav>
+
+<section style="min-height: calc(100vh - 82px); display: flex; align-items: center; justify-content: center; padding: 40px;">
+  <div class="card" style="max-width: 380px; width: 100%; padding: 32px;">
+    <div class="eyebrow" style="margin-bottom: 10px;" id="form-eyebrow">Log in or create your EatWise account.</div>
+    <h1 style="font-size: 26px; margin-bottom: 22px;" id="form-title">Log in</h1>
+
+    <form id="auth-form">
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" autocomplete="current-password" minlength="6" required>
+      </div>
+      <div class="form-error" id="form-error"></div>
+      <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;" id="submit-btn">Log in</button>
+    </form>
+
+    <button type="button" class="btn btn-ghost" style="width: 100%; justify-content: center; margin-top: 10px;" id="google-btn">
+      Continue with Google
+    </button>
+
+    <div class="form-toggle">
+      <span id="toggle-copy">Don't have an account?</span>
+      <a href="#" id="toggle-mode">Sign up</a>
+    </div>
+  </div>
+</section>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/firebaseClient.js"></script>
+<script src="assets/js/toast.js"></script>
+<script src="assets/js/auth.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+[debug] [2026-07-09T05:20:40.985Z] ----------------------------------------------------------------------
+[debug] [2026-07-09T05:20:40.987Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\madew\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-07-09T05:20:40.987Z] CLI Version:   15.15.0
+[debug] [2026-07-09T05:20:40.987Z] Platform:      win32
+[debug] [2026-07-09T05:20:40.988Z] Node Version:  v25.8.1
+[debug] [2026-07-09T05:20:40.988Z] Time:          Thu Jul 09 2026 10:50:40 GMT+0530 (India Standard Time)
+[debug] [2026-07-09T05:20:40.988Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  D:\CODING\Git Project\HTML & CSS Git\eatwise
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-07-09T05:20:54.947Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-07-09T05:20:54.948Z] > authorizing via signed-in user (madewaromkar966529@gmail.com)
+[debug] [2026-07-09T05:20:54.949Z] Checked if tokens are valid: true, expires at: 1783577188187
+[debug] [2026-07-09T05:20:54.949Z] Checked if tokens are valid: true, expires at: 1783577188187
+[debug] [2026-07-09T05:20:54.950Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/eat-wise-9bfdf [none]
+[debug] [2026-07-09T05:20:55.830Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/eat-wise-9bfdf 200
+[debug] [2026-07-09T05:20:55.830Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/eat-wise-9bfdf {"projectId":"eat-wise-9bfdf","projectNumber":"745119196217","displayName":"Eat Wise","name":"projects/eat-wise-9bfdf","resources":{"hostingSite":"eat-wise-9bfdf"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_5e6b91d4-a3d1-4bf0-8bdb-7cb7065ca529"}
+[info] i  Using project eat-wise-9bfdf (Eat Wise) . 
+[info] 
+=== Dataconnect Setup
+[info] i  dataconnect: ensuring required API firebasedataconnect.googleapis.com is enabled... 
+[info] i  dataconnect: ensuring required API sqladmin.googleapis.com is enabled... 
+[debug] [2026-07-09T05:20:55.852Z] Checked if tokens are valid: true, expires at: 1783577188187
+[debug] [2026-07-09T05:20:55.852Z] Checked if tokens are valid: true, expires at: 1783577188187
+[debug] [2026-07-09T05:20:55.852Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/eat-wise-9bfdf/locations/-/services [none]
+[debug] [2026-07-09T05:20:58.681Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/eat-wise-9bfdf/locations/-/services 200
+[debug] [2026-07-09T05:20:58.682Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/eat-wise-9bfdf/locations/-/services {}
+[info] i  : ensuring required API cloudaicompanion.googleapis.com is enabled... 
+[debug] [2026-07-09T05:21:01.765Z] Checked if tokens are valid: true, expires at: 1783577188187
+[debug] [2026-07-09T05:21:01.766Z] Checked if tokens are valid: true, expires at: 1783577188187
+[debug] [2026-07-09T05:21:01.766Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/eat-wise-9bfdf/services/cloudaicompanion.googleapis.com [none]
+[debug] [2026-07-09T05:21:01.766Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/eat-wise-9bfdf/services/cloudaicompanion.googleapis.com  x-goog-user-project=eat-wise-9bfdf
+[debug] [2026-07-09T05:21:04.126Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/eat-wise-9bfdf/services/cloudaicompanion.googleapis.com 200
+[debug] [2026-07-09T05:21:04.126Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/eat-wise-9bfdf/services/cloudaicompanion.googleapis.com [omitted]
+[warn] !  : missing required API cloudaicompanion.googleapis.com. Enabling now... 
+[debug] [2026-07-09T05:21:04.127Z] Checked if tokens are valid: true, expires at: 1783577188187
+[debug] [2026-07-09T05:21:04.127Z] Checked if tokens are valid: true, expires at: 1783577188187
+[debug] [2026-07-09T05:21:04.127Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/eat-wise-9bfdf/services/cloudaicompanion.googleapis.com:enable [none]
+[debug] [2026-07-09T05:21:04.127Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/eat-wise-9bfdf/services/cloudaicompanion.googleapis.com:enable  x-goog-user-project=eat-wise-9bfdf
+[debug] [2026-07-09T05:21:06.045Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/eat-wise-9bfdf/services/cloudaicompanion.googleapis.com:enable 200
+[debug] [2026-07-09T05:21:06.045Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/eat-wise-9bfdf/services/cloudaicompanion.googleapis.com:enable [omitted]
+[debug] [2026-07-09T05:21:31.575Z] Checked if tokens are valid: true, expires at: 1783577188187
+[debug] [2026-07-09T05:21:31.575Z] Checked if tokens are valid: true, expires at: 1783577188187
+[debug] [2026-07-09T05:21:31.576Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/eat-wise-9bfdf/billingInfo [none]
+[debug] [2026-07-09T05:21:33.562Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/eat-wise-9bfdf/billingInfo 200
+[debug] [2026-07-09T05:21:33.562Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/eat-wise-9bfdf/billingInfo {"name":"projects/eat-wise-9bfdf/billingInfo","projectId":"eat-wise-9bfdf","billingAccountName":"","billingEnabled":false}
+[debug] [2026-07-09T05:21:33.563Z] Checked if tokens are valid: true, expires at: 1783577188187
+[debug] [2026-07-09T05:21:33.563Z] Checked if tokens are valid: true, expires at: 1783577188187
+[debug] [2026-07-09T05:21:33.563Z] >>> [apiv2][query] GET https://monitoring.googleapis.com/v3/projects/eat-wise-9bfdf/timeSeries/ filter=metric.type%3D%22serviceruntime.googleapis.com%2Fquota%2Fallocation%2Fusage%22+AND+metric.label.quota_metric+%3D+%22sqladmin.googleapis.com%2Ffdc_lifetime_free_trial_per_project%22&interval.endTime=2026-07-09T05%3A21%3A33.562Z&interval.startTime=2026-07-02T05%3A21%3A33.562Z
+[debug] [2026-07-09T05:21:35.644Z] <<< [apiv2][status] GET https://monitoring.googleapis.com/v3/projects/eat-wise-9bfdf/timeSeries/ 200
+[debug] [2026-07-09T05:21:35.644Z] <<< [apiv2][body] GET https://monitoring.googleapis.com/v3/projects/eat-wise-9bfdf/timeSeries/ {"unit":"1"}
+[info] +  dataconnect: CloudSQL no cost trial available! 
+[debug] [2026-07-09T05:21:35.644Z] Checked if tokens are valid: true, expires at: 1783577188187
+[debug] [2026-07-09T05:21:35.644Z] Checked if tokens are valid: true, expires at: 1783577188187
+[debug] [2026-07-09T05:21:35.644Z] >>> [apiv2][query] GET https://sqladmin.googleapis.com/v1/projects/eat-wise-9bfdf/instances [none]
+[debug] [2026-07-09T05:21:37.241Z] <<< [apiv2][status] GET https://sqladmin.googleapis.com/v1/projects/eat-wise-9bfdf/instances 200
+[debug] [2026-07-09T05:21:37.241Z] <<< [apiv2][body] GET https://sqladmin.googleapis.com/v1/projects/eat-wise-9bfdf/instances {}
+[debug] [2026-07-09T05:21:37.242Z] Checked if tokens are valid: true, expires at: 1783577188187
+[debug] [2026-07-09T05:21:37.242Z] Checked if tokens are valid: true, expires at: 1783577188187
+[debug] [2026-07-09T05:21:37.242Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/eat-wise-9bfdf/locations [none]
+[debug] [2026-07-09T05:21:39.164Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/eat-wise-9bfdf/locations 200
+[debug] [2026-07-09T05:21:39.175Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/eat-wise-9bfdf/locations {"locations":[{"name":"projects/eat-wise-9bfdf/locations/asia-east1","locationId":"asia-east1","displayName":"Taiwan"},{"name":"projects/eat-wise-9bfdf/locations/asia-east2","locationId":"asia-east2","displayName":"Hong Kong"},{"name":"projects/eat-wise-9bfdf/locations/asia-northeast1","locationId":"asia-northeast1","displayName":"Tokyo"},{"name":"projects/eat-wise-9bfdf/locations/asia-northeast2","locationId":"asia-northeast2","displayName":"Osaka"},{"name":"projects/eat-wise-9bfdf/locations/asia-northeast3","locationId":"asia-northeast3","displayName":"Seoul"},{"name":"projects/eat-wise-9bfdf/locations/asia-south1","locationId":"asia-south1","displayName":"Mumbai"},{"name":"projects/eat-wise-9bfdf/locations/asia-southeast1","locationId":"asia-southeast1","displayName":"Singapore"},{"name":"projects/eat-wise-9bfdf/locations/asia-southeast2","locationId":"asia-southeast2","displayName":"Jakarta"},{"name":"projects/eat-wise-9bfdf/locations/australia-southeast1","locationId":"australia-southeast1","displayName":"Sydney"},{"name":"projects/eat-wise-9bfdf/locations/australia-southeast2","locationId":"australia-southeast2","displayName":"Melbourne"},{"name":"projects/eat-wise-9bfdf/locations/europe-central2","locationId":"europe-central2","displayName":"Warsaw"},{"name":"projects/eat-wise-9bfdf/locations/europe-north1","locationId":"europe-north1","displayName":"Finland"},{"name":"projects/eat-wise-9bfdf/locations/europe-southwest1","locationId":"europe-southwest1","displayName":"Madrid"},{"name":"projects/eat-wise-9bfdf/locations/europe-west1","locationId":"europe-west1","displayName":"Belgium"},{"name":"projects/eat-wise-9bfdf/locations/europe-west2","locationId":"europe-west2","displayName":"London"},{"name":"projects/eat-wise-9bfdf/locations/europe-west3","locationId":"europe-west3","displayName":"Frankfurt"},{"name":"projects/eat-wise-9bfdf/locations/europe-west4","locationId":"europe-west4","displayName":"Netherlands"},{"name":"projects/eat-wise-9bfdf/locations/europe-west6","locationId":"europe-west6","displayName":"Zurich"},{"name":"projects/eat-wise-9bfdf/locations/europe-west8","locationId":"europe-west8","displayName":"Milan"},{"name":"projects/eat-wise-9bfdf/locations/europe-west9","locationId":"europe-west9","displayName":"Paris"},{"name":"projects/eat-wise-9bfdf/locations/me-west1","locationId":"me-west1","displayName":"Tel Aviv"},{"name":"projects/eat-wise-9bfdf/locations/northamerica-northeast1","locationId":"northamerica-northeast1","displayName":"Montréal"},{"name":"projects/eat-wise-9bfdf/locations/northamerica-northeast2","locationId":"northamerica-northeast2","displayName":"Toronto"},{"name":"projects/eat-wise-9bfdf/locations/southamerica-east1","locationId":"southamerica-east1","displayName":"São Paulo"},{"name":"projects/eat-wise-9bfdf/locations/southamerica-west1","locationId":"southamerica-west1","displayName":"Santiago"},{"name":"projects/eat-wise-9bfdf/locations/us-central1","locationId":"us-central1","displayName":"Iowa"},{"name":"projects/eat-wise-9bfdf/locations/us-east1","locationId":"us-east1","displayName":"South Carolina"},{"name":"projects/eat-wise-9bfdf/locations/us-east4","locationId":"us-east4","displayName":"Northern Virginia"},{"name":"projects/eat-wise-9bfdf/locations/us-south1","locationId":"us-south1","displayName":"Dallas"},{"name":"projects/eat-wise-9bfdf/locations/us-west1","locationId":"us-west1","displayName":"Oregon"},{"name":"projects/eat-wise-9bfdf/locations/us-west2","locationId":"us-west2","displayName":"Los Angeles"},{"name":"projects/eat-wise-9bfdf/locations/us-west3","locationId":"us-west3","displayName":"Salt Lake City"},{"name":"projects/eat-wise-9bfdf/locations/us-west4","locationId":"us-west4","displayName":"Las Vegas"}]}
+[debug] [2026-07-09T05:21:42.883Z] ExitPromptError: User force closed the prompt with SIGINT
+    at Interface.sigint (C:\Users\madew\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\@inquirer\core\dist\commonjs\lib\create-prompt.js:101:37)
+    at Interface.emit (node:events:508:20)
+    at [_ttyWrite] [as _ttyWrite] (node:internal/readline/interface:1327:18)
+    at ReadStream.onkeypress (node:internal/readline/interface:284:20)
+    at ReadStream.emit (node:events:520:22)
+    at emitKeys (node:internal/readline/utils:371:14)
+    at emitKeys.next (<anonymous>)
+    at ReadStream.onData (node:internal/readline/emitKeypressEvents:64:36)
+    at ReadStream.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+[error] 
+[error] Error: An unexpected error has occurred.

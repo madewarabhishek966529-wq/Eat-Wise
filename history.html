@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>History — EatWise</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700;900&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="app">
+  <aside class="sidebar">
+    <a href="dashboard.html" class="sidebar__brand"><span class="tick">/</span>EatWise</a>
+    <nav class="sidebar__nav">
+      <a href="dashboard.html" class="sidebar__link"><span class="num">01</span>Dashboard</a>
+      <a href="analyze.html" class="sidebar__link"><span class="num">02</span>Analyze</a>
+      <a href="history.html" class="sidebar__link active"><span class="num">03</span>History</a>
+      <a href="saved.html" class="sidebar__link"><span class="num">04</span>Saved</a>
+      <a href="chat.html" class="sidebar__link"><span class="num">05</span>Ask EatWise</a>
+      <a href="profile.html" class="sidebar__link"><span class="num">06</span>Profile</a>
+      <a href="settings.html" class="sidebar__link"><span class="num">07</span>Settings</a>
+    </nav>
+    <div class="sidebar__foot mono">Signed in as<br><span style="color: var(--paper);" data-user-email>—</span><br><a href="#" data-signout style="color: var(--paper); opacity: 0.7;">Sign out</a></div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <div>
+        <div class="eyebrow" style="margin-bottom: 8px;">Every meal EatWise has analyzed for you.</div>
+        <h1 style="font-size: 30px;">History</h1>
+      </div>
+      <a href="analyze.html" class="btn btn-primary">+ Analyze a meal</a>
+    </div>
+
+    <div class="card" style="margin-bottom: 20px;">
+      <input type="search" id="search-input" placeholder="Search by food name…" style="width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: var(--radius); font-family: var(--body); font-size: 14px;">
+    </div>
+
+    <div class="card">
+      <div id="history-list"><p class="mono" style="color: var(--ink-soft); font-size: 13px;">Loading…</p></div>
+    </div>
+  </main>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/firebaseClient.js"></script>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/toast.js"></script>
+<script src="assets/js/history.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
